@@ -14,7 +14,7 @@ A (hopefully) growing collection of Oxygen Not Included mods.
 | [ExpressiveDupes](src/ExpressiveDupes) | Dupes smile by default. The flat (._.) face is reserved for stoic dupes. Dupes also carry their selection screen idle animation into the colony — vanilla expressions take over past certain thresholds (stress, sadness, etc.). | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3846409345) |
 | [FloatingDebris](src/FloatingDebris) | All debris floats. Revival and extension of [Heinermann's Floatation](https://github.com/heinermann/ONI_Mods/tree/master/Floating). | WIP |
 | [TraitRework](src/TraitRework) | Patched revival of [Peter Han's Traits Reworked](https://github.com/peterhaneve/ONIMods/tree/main/TraitRework). | WIP |
-| [DoubleBed](src/DoubleBed) | Adds a double bed building where two duplicants can sleep. Fix of abandoned [ihoromi4/ONIMods](https://github.com/ihoromi4/ONIMods). | WIP |
+| [DoubleBed](src/DoubleBed) | Adds a double bed building where two duplicants can sleep. Fix of abandoned [Double Bed](https://github.com/ihoromi4/tree/main/source/DoubleBed). | WIP |
 
 ## Building from Source
 
