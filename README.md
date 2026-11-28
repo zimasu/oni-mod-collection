@@ -1,4 +1,4 @@
-# broken-printer
+# oni-mod-collection
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-zimasu-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/zimasu)
@@ -10,7 +10,7 @@ A (hopefully) growing collection of Oxygen Not Included mods.
 
 | Mod | Description | Steam Workshop |
 |-----|-------------|----------------|
-| [ExpressiveDupes](src/ExpressiveDupes) | Dupes smile by default. The flat (._.) face is reserved for stoic dupes. Dupes also carry their selection screen idle animation into the colony — vanilla expressions take over past certain thresholds (stress, sadness, etc.). | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3846409345) |
+| [ExpressiveDupes](src/ExpressiveDupes) | Dupes smile by default. The flat (._.) face is reserved for stoic dupes. Dupes also carry their selection screen idle animation into the colony â€” vanilla expressions take over past certain thresholds (stress, sadness, etc.). | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3846409345) |
 | [ImperfectCopy](src/ImperfectCopy) | Duplicants have a realistic aging lifecycle with buffs/debuffs. Based on [Zonkeeh's DuplicantLifecycles](https://github.com/Zonkeeh/ONI-Mods). | WIP |
 
 ## Building from Source
